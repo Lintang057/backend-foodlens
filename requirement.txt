@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+scikit-learn
+pillow
+numpy
+sqlalchemy
+python-multipart
+python-dotenv
